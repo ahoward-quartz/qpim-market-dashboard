@@ -677,7 +677,7 @@ chart_gdp,12/31/2025,0.5,economy
 chart_gdp,3/31/2026,2.1,economy
 chart_gdp,6/30/2026,1.5,economy
 chart_gdp,9/30/2026,3.4,economy
-chart_gdp,12/31/2026,3.481,economy
+chart_gdp,12/31/2026,3.2093,economy
 chart_inflation,11/30/2021,4.7971,economy
 chart_inflation,12/31/2021,5.0842,economy
 chart_inflation,1/31/2022,5.3255,economy
@@ -754,8 +754,8 @@ info_gdp,ChartInterpretation,"A high reading reflects above-trend, healthy econo
 info_gdp,ChartLabel,GDP Growth,economy
 info_gdp,ChartMetric,Real GDP Growth,economy
 info_gdp,ChartSource,"Federal Reserve (https://fred.stlouisfed.org/series/A191RL1Q225SBEA, https://fred.stlouisfed.org/series/GDPNOW)",economy
-info_gdp,CurrentScore,54,economy
-info_gdp,CurrentValue,3.481,economy
+info_gdp,CurrentScore,49,economy
+info_gdp,CurrentValue,3.2093,economy
 info_gdp,OneYearTrend,Improving,economy
 info_inflation,AsOfDate,9/30/2026,economy
 info_inflation,ChartDateRange,2021-11-30 to 2026-09-30,economy
@@ -777,17 +777,16 @@ info_credit,CurrentScore,55,summary
 info_credit,OneYearTrend,Weakening,summary
 info_economy,AsOfDate,12/31/2026,summary
 info_economy,ChartLabel,Economy,summary
-info_economy,CurrentScore,51,summary
+info_economy,CurrentScore,49,summary
 info_economy,OneYearTrend,Improving,summary
-info_technical,AsOfDate,11/13/2026,summary
+info_technical,AsOfDate,11/20/2026,summary
 info_technical,ChartLabel,Technical,summary
-info_technical,CurrentScore,40,summary
+info_technical,CurrentScore,17,summary
 info_technical,OneYearTrend,Weakening,summary
 info_valuation,AsOfDate,10/31/2026,summary
 info_valuation,ChartLabel,Valuation,summary
 info_valuation,CurrentScore,16,summary
 info_valuation,OneYearTrend,Improving,summary
-chart_breadth,11/14/2025,52.13,technical
 chart_breadth,11/21/2025,51.56,technical
 chart_breadth,11/28/2025,58.71,technical
 chart_breadth,12/5/2025,59.91,technical
@@ -839,8 +838,8 @@ chart_breadth,10/16/2026,46.56,technical
 chart_breadth,10/23/2026,50.57,technical
 chart_breadth,10/30/2026,53.81,technical
 chart_breadth,11/6/2026,52,technical
-chart_breadth,11/13/2026,56.42,technical
-chart_momentum,11/14/2025,18.0917,technical
+chart_breadth,11/13/2026,56.48,technical
+chart_breadth,11/20/2026,40.92,technical
 chart_momentum,11/21/2025,17.5807,technical
 chart_momentum,11/28/2025,23.111,technical
 chart_momentum,12/5/2025,20.4305,technical
@@ -893,7 +892,7 @@ chart_momentum,10/23/2026,13.1689,technical
 chart_momentum,10/30/2026,13.4777,technical
 chart_momentum,11/6/2026,3.051,technical
 chart_momentum,11/13/2026,4.8363,technical
-chart_volatility,11/14/2025,21.58,technical
+chart_momentum,11/20/2026,-6.3223,technical
 chart_volatility,11/21/2025,23.96,technical
 chart_volatility,11/28/2025,19.64,technical
 chart_volatility,12/5/2025,19.27,technical
@@ -946,36 +945,37 @@ chart_volatility,10/23/2026,20.48,technical
 chart_volatility,10/30/2026,20.78,technical
 chart_volatility,11/6/2026,24.6,technical
 chart_volatility,11/13/2026,20.62,technical
-info_breadth,AsOfDate,11/13/2026,technical
-info_breadth,ChartDateRange,2025-11-14 to 2026-11-13,technical
+chart_volatility,11/20/2026,30.94,technical
+info_breadth,AsOfDate,11/20/2026,technical
+info_breadth,ChartDateRange,2025-11-21 to 2026-11-20,technical
 info_breadth,ChartDescription,The Breadth chart displays the percentage of S&P 1500 constituent stocks trading above their 200-day moving average. The metric is updated weekly.,technical
 info_breadth,ChartInterpretation,"A high Breadth reading means that a large proportion of stocks in the broad market are participating in the current trend, reflecting a healthy, broad-based advance. A low Breadth reading means that fewer stocks are trading above their long-term trend line, which can signal a narrow, less durable market rally even if the headline index is rising.",technical
 info_breadth,ChartLabel,Breadth,technical
 info_breadth,ChartMetric,S&P 1500 % of Stocks Above 200-Day MA,technical
 info_breadth,ChartSource,S&P Global (https://www.spglobal.com/spdji/en/indices/equity/sp-composite-1500/#overview),technical
-info_breadth,CurrentScore,41,technical
-info_breadth,CurrentValue,56.42,technical
-info_breadth,OneYearTrend,Improving,technical
-info_momentum,AsOfDate,11/13/2026,technical
-info_momentum,ChartDateRange,2025-11-14 to 2026-11-13,technical
+info_breadth,CurrentScore,19,technical
+info_breadth,CurrentValue,40.92,technical
+info_breadth,OneYearTrend,Weakening,technical
+info_momentum,AsOfDate,11/20/2026,technical
+info_momentum,ChartDateRange,2025-11-21 to 2026-11-20,technical
 info_momentum,ChartDescription,"The Momentum chart displays Quartz's proprietary Momentum Score, which is calculated using 1-month, 3-month, 6-month, and 12-month trailing returns on the S&P 500 Price Index. The Score is updated and displayed on a weekly basis.",technical
 info_momentum,ChartInterpretation,A high positive Momentum Score means that the equity market is in a favorable upward trend while a negative Score means that the market is in a downward trend. Scores further away from zero indicate stronger trends while scores close to zero indicate that the Momentum factor is not currently driving the market in either direction.,technical
 info_momentum,ChartLabel,Momentum,technical
 info_momentum,ChartMetric,Quartz S&P 500 Trend Score,technical
 info_momentum,ChartSource,Quartz Partners and S&P Global (https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview),technical
-info_momentum,CurrentScore,40,technical
-info_momentum,CurrentValue,4.8363,technical
+info_momentum,CurrentScore,23,technical
+info_momentum,CurrentValue,-6.3223,technical
 info_momentum,OneYearTrend,Weakening,technical
-info_volatility,AsOfDate,11/13/2026,technical
-info_volatility,ChartDateRange,2025-11-14 to 2026-11-13,technical
+info_volatility,AsOfDate,11/20/2026,technical
+info_volatility,ChartDateRange,2025-11-21 to 2026-11-20,technical
 info_volatility,ChartDescription,"The Volatility chart displays the Cboe 3-Month Volatility Index (VXV), which measures the market's expectation of S&P 500 volatility over the next three months.",technical
 info_volatility,ChartInterpretation,"A low Volatility reading corresponds to low expected/implied volatility, reflecting calm market conditions that are typically favorable for equities. A high Volatility reading corresponds to elevated expected volatility, reflecting investor uncertainty or stress, which has historically coincided with market drawdowns.",technical
 info_volatility,ChartLabel,Volatility,technical
 info_volatility,ChartMetric,CBOE 3-Month Volatility Index,technical
 info_volatility,ChartSource,Cboe Global Markets (https://www.cboe.com/us/indices/dashboard/vxv/),technical
-info_volatility,CurrentScore,40,technical
-info_volatility,CurrentValue,20.62,technical
-info_volatility,OneYearTrend,Improving,technical
+info_volatility,CurrentScore,9,technical
+info_volatility,CurrentValue,30.94,technical
+info_volatility,OneYearTrend,Weakening,technical
 chart_ev,11/30/2021,24.5,valuation
 chart_ev,12/31/2021,23.6,valuation
 chart_ev,1/31/2022,22,valuation
@@ -1163,7 +1163,7 @@ info_ev,ChartInterpretation,"A low reading  indicates the market is cheap relati
 info_ev,ChartLabel,Enterprise Valuation,valuation
 info_ev,ChartMetric,S&P 500 EV to EBIT (TTM),valuation
 info_ev,ChartSource,S&P Global (https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview),valuation
-info_ev,CurrentScore,25,valuation
+info_ev,CurrentScore,24,valuation
 info_ev,CurrentValue,23.3,valuation
 info_ev,OneYearTrend,Improving,valuation
 info_pe,AsOfDate,10/31/2026,valuation
