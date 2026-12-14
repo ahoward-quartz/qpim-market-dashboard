@@ -118,6 +118,7 @@ chart_aeo,7/31/2026,27.2007,behavioral
 chart_aeo,8/31/2026,27.9293,behavioral
 chart_aeo,9/30/2026,26.75,behavioral
 chart_aeo,10/31/2026,24.05,behavioral
+chart_aeo,11/30/2026,18.32,behavioral
 chart_barometer,12/31/2016,10,behavioral
 chart_barometer,1/31/2017,10.3333,behavioral
 chart_barometer,2/28/2017,12,behavioral
@@ -237,6 +238,7 @@ chart_barometer,7/31/2026,11.6667,behavioral
 chart_barometer,8/31/2026,11.3333,behavioral
 chart_barometer,9/30/2026,12,behavioral
 chart_barometer,10/31/2026,12.3333,behavioral
+chart_barometer,11/30/2026,12,behavioral
 chart_preference,12/31/2016,49,behavioral
 chart_preference,1/31/2017,67,behavioral
 chart_preference,2/28/2017,89,behavioral
@@ -257,12 +259,12 @@ chart_preference,4/30/2018,44,behavioral
 chart_preference,5/31/2018,51,behavioral
 chart_preference,6/30/2018,61,behavioral
 chart_preference,7/31/2018,44,behavioral
-chart_preference,8/31/2018,51,behavioral
+chart_preference,8/31/2018,52,behavioral
 chart_preference,9/30/2018,44,behavioral
-chart_preference,10/31/2018,34,behavioral
+chart_preference,10/31/2018,35,behavioral
 chart_preference,11/30/2018,35,behavioral
 chart_preference,12/31/2018,35,behavioral
-chart_preference,1/31/2019,43,behavioral
+chart_preference,1/31/2019,44,behavioral
 chart_preference,2/28/2019,52,behavioral
 chart_preference,3/31/2019,52,behavioral
 chart_preference,4/30/2019,52,behavioral
@@ -270,7 +272,7 @@ chart_preference,5/31/2019,44,behavioral
 chart_preference,6/30/2019,34,behavioral
 chart_preference,7/31/2019,51,behavioral
 chart_preference,8/31/2019,34,behavioral
-chart_preference,9/30/2019,44,behavioral
+chart_preference,9/30/2019,45,behavioral
 chart_preference,10/31/2019,51,behavioral
 chart_preference,11/30/2019,68,behavioral
 chart_preference,12/31/2019,61,behavioral
@@ -283,14 +285,14 @@ chart_preference,6/30/2020,28,behavioral
 chart_preference,7/31/2020,22,behavioral
 chart_preference,8/31/2020,34,behavioral
 chart_preference,9/30/2020,21,behavioral
-chart_preference,10/31/2020,21,behavioral
+chart_preference,10/31/2020,22,behavioral
 chart_preference,11/30/2020,22,behavioral
 chart_preference,12/31/2020,45,behavioral
 chart_preference,1/31/2021,45,behavioral
 chart_preference,2/28/2021,62,behavioral
 chart_preference,3/31/2021,62,behavioral
 chart_preference,4/30/2021,62,behavioral
-chart_preference,5/31/2021,50,behavioral
+chart_preference,5/31/2021,51,behavioral
 chart_preference,6/30/2021,51,behavioral
 chart_preference,7/31/2021,61,behavioral
 chart_preference,8/31/2021,61,behavioral
@@ -298,10 +300,10 @@ chart_preference,9/30/2021,77,behavioral
 chart_preference,10/31/2021,77,behavioral
 chart_preference,11/30/2021,50,behavioral
 chart_preference,12/31/2021,28,behavioral
-chart_preference,1/31/2022,33,behavioral
+chart_preference,1/31/2022,34,behavioral
 chart_preference,2/28/2022,28,behavioral
 chart_preference,3/31/2022,21,behavioral
-chart_preference,4/30/2022,12,behavioral
+chart_preference,4/30/2022,13,behavioral
 chart_preference,5/31/2022,9,behavioral
 chart_preference,6/30/2022,5,behavioral
 chart_preference,7/31/2022,9,behavioral
@@ -313,22 +315,22 @@ chart_preference,12/31/2022,5,behavioral
 chart_preference,1/31/2023,8,behavioral
 chart_preference,2/28/2023,8,behavioral
 chart_preference,3/31/2023,13,behavioral
-chart_preference,4/30/2023,9,behavioral
+chart_preference,4/30/2023,10,behavioral
 chart_preference,5/31/2023,10,behavioral
 chart_preference,6/30/2023,18,behavioral
-chart_preference,7/31/2023,13,behavioral
+chart_preference,7/31/2023,14,behavioral
 chart_preference,8/31/2023,18,behavioral
 chart_preference,9/30/2023,21,behavioral
 chart_preference,10/31/2023,13,behavioral
-chart_preference,11/30/2023,28,behavioral
+chart_preference,11/30/2023,29,behavioral
 chart_preference,12/31/2023,46,behavioral
 chart_preference,1/31/2024,33,behavioral
 chart_preference,2/29/2024,33,behavioral
-chart_preference,3/31/2024,45,behavioral
+chart_preference,3/31/2024,46,behavioral
 chart_preference,4/30/2024,50,behavioral
 chart_preference,5/31/2024,46,behavioral
 chart_preference,6/30/2024,32,behavioral
-chart_preference,7/31/2024,32,behavioral
+chart_preference,7/31/2024,33,behavioral
 chart_preference,8/31/2024,33,behavioral
 chart_preference,9/30/2024,33,behavioral
 chart_preference,10/31/2024,63,behavioral
@@ -347,7 +349,7 @@ chart_preference,10/31/2025,18,behavioral
 chart_preference,11/30/2025,13,behavioral
 chart_preference,12/31/2025,13,behavioral
 chart_preference,1/31/2026,8,behavioral
-chart_preference,2/28/2026,8,behavioral
+chart_preference,2/28/2026,9,behavioral
 chart_preference,3/31/2026,9,behavioral
 chart_preference,4/30/2026,13,behavioral
 chart_preference,5/31/2026,9,behavioral
@@ -356,28 +358,29 @@ chart_preference,7/31/2026,4,behavioral
 chart_preference,8/31/2026,4,behavioral
 chart_preference,9/30/2026,4,behavioral
 chart_preference,10/31/2026,8,behavioral
-info_aeo,AsOfDate,10/31/2026,behavioral
-info_aeo,ChartDateRange,2016-12-31 to 2026-10-31,behavioral
+chart_preference,11/30/2026,8,behavioral
+info_aeo,AsOfDate,11/30/2026,behavioral
+info_aeo,ChartDateRange,2016-12-31 to 2026-11-30,behavioral
 info_aeo,ChartDescription,"The Market Type chart displays Quartz's Market Type Score, based on the Active Equity Opportunity metric, which gauges the degree of dispersion/differentiation among individual stock returns within the market.",behavioral
 info_aeo,ChartInterpretation,"A high Score indicates elevated dispersion among individual stocks, a market environment where stock-picking (active management) has more opportunity to add value. A low Score indicates stocks are moving more uniformly together (higher correlation), an environment that is typically more favorable to passive/index-based exposure.",behavioral
 info_aeo,ChartLabel,Market Type,behavioral
 info_aeo,ChartMetric,Active Equity Opportunity,behavioral
 info_aeo,ChartSource,Quartz Partners,behavioral
-info_aeo,CurrentScore,79,behavioral
-info_aeo,CurrentValue,24.05,behavioral
-info_aeo,OneYearTrend,Improving,behavioral
-info_barometer,AsOfDate,10/31/2026,behavioral
-info_barometer,ChartDateRange,2016-12-31 to 2026-10-31,behavioral
+info_aeo,CurrentScore,71,behavioral
+info_aeo,CurrentValue,18.32,behavioral
+info_aeo,OneYearTrend,Weakening,behavioral
+info_barometer,AsOfDate,11/30/2026,behavioral
+info_barometer,ChartDateRange,2016-12-31 to 2026-11-30,behavioral
 info_barometer,ChartDescription,"The Market Barometer chart displays Quartz's Market Barometer Score, based on the average of Quartz's three Behavioral Market Barometers: US Large Cap, US Small Cap, and International Developed.",behavioral
 info_barometer,ChartInterpretation,"A high Score corresponds to a higher blended expected forward return for equities and a favorable backdrop for risk assets. A low Score corresponds to a lower blended expected forward return, suggesting a more cautious return outlook.",behavioral
 info_barometer,ChartLabel,Market Barometer,behavioral
 info_barometer,ChartMetric,Blended Expected Equity Market Returns,behavioral
 info_barometer,ChartSource,Quartz Partners,behavioral
-info_barometer,CurrentScore,78,behavioral
-info_barometer,CurrentValue,12.3333,behavioral
+info_barometer,CurrentScore,71,behavioral
+info_barometer,CurrentValue,12,behavioral
 info_barometer,OneYearTrend,Weakening,behavioral
-info_preference,AsOfDate,10/31/2026,behavioral
-info_preference,ChartDateRange,2016-12-31 to 2026-10-31,behavioral
+info_preference,AsOfDate,11/30/2026,behavioral
+info_preference,ChartDateRange,2016-12-31 to 2026-11-30,behavioral
 info_preference,ChartDescription,"The Equity Preference chart displays Quartz's Equity Preference Score, based on the ranking of current investor preference for equity strategies versus the ranking of long-term investor preference for equity strategies.",behavioral
 info_preference,ChartInterpretation,"A high Score indicates an allocation favoring equities over cash equivalents (a risk-on posture), while a low Score indicates an allocation favoring cash equivalents over equities (a more cautious or risk-off posture).",behavioral
 info_preference,ChartLabel,Equity Preference,behavioral
@@ -674,7 +677,7 @@ chart_gdp,12/31/2025,0.2,economy
 chart_gdp,3/31/2026,2.5,economy
 chart_gdp,6/30/2026,2.2,economy
 chart_gdp,9/30/2026,4.3,economy
-chart_gdp,12/31/2026,3.1036,economy
+chart_gdp,12/31/2026,1.508,economy
 chart_inflation,12/31/2021,5.0842,economy
 chart_inflation,1/31/2022,5.3255,economy
 chart_inflation,2/28/2022,5.5687,economy
@@ -751,8 +754,8 @@ info_gdp,ChartInterpretation,"A high reading reflects above-trend, healthy econo
 info_gdp,ChartLabel,GDP Growth,economy
 info_gdp,ChartMetric,Real GDP Growth,economy
 info_gdp,ChartSource,"Federal Reserve (https://fred.stlouisfed.org/series/A191RL1Q225SBEA, https://fred.stlouisfed.org/series/GDPNOW)",economy
-info_gdp,CurrentScore,48,economy
-info_gdp,CurrentValue,3.1036,economy
+info_gdp,CurrentScore,24,economy
+info_gdp,CurrentValue,1.508,economy
 info_gdp,OneYearTrend,Improving,economy
 info_inflation,AsOfDate,10/31/2026,economy
 info_inflation,ChartDateRange,2021-12-31 to 2026-10-31,economy
@@ -764,9 +767,9 @@ info_inflation,ChartSource,U.S. Bureau of Economic Analysis (https://www.bea.gov
 info_inflation,CurrentScore,38,economy
 info_inflation,CurrentValue,3.2611,economy
 info_inflation,OneYearTrend,Weakening,economy
-info_behavioral,AsOfDate,10/31/2026,summary
+info_behavioral,AsOfDate,11/30/2026,summary
 info_behavioral,ChartLabel,Behavioral,summary
-info_behavioral,CurrentScore,55,summary
+info_behavioral,CurrentScore,50,summary
 info_behavioral,OneYearTrend,Weakening,summary
 info_credit,AsOfDate,11/30/2026,summary
 info_credit,ChartLabel,Credit,summary
@@ -774,17 +777,16 @@ info_credit,CurrentScore,52,summary
 info_credit,OneYearTrend,Weakening,summary
 info_economy,AsOfDate,12/31/2026,summary
 info_economy,ChartLabel,Economy,summary
-info_economy,CurrentScore,50,summary
+info_economy,CurrentScore,42,summary
 info_economy,OneYearTrend,Improving,summary
-info_technical,AsOfDate,12/4/2026,summary
+info_technical,AsOfDate,12/11/2026,summary
 info_technical,ChartLabel,Technical,summary
-info_technical,CurrentScore,29,summary
+info_technical,CurrentScore,23,summary
 info_technical,OneYearTrend,Weakening,summary
 info_valuation,AsOfDate,11/30/2026,summary
 info_valuation,ChartLabel,Valuation,summary
-info_valuation,CurrentScore,22,summary
+info_valuation,CurrentScore,21,summary
 info_valuation,OneYearTrend,Improving,summary
-chart_breadth,12/5/2025,59.91,technical
 chart_breadth,12/12/2025,62.77,technical
 chart_breadth,12/19/2025,60.64,technical
 chart_breadth,12/26/2025,61.1,technical
@@ -837,7 +839,7 @@ chart_breadth,11/13/2026,56.48,technical
 chart_breadth,11/20/2026,40.92,technical
 chart_breadth,11/27/2026,53,technical
 chart_breadth,12/4/2026,50.33,technical
-chart_momentum,12/5/2025,20.4305,technical
+chart_breadth,12/11/2026,41.68,technical
 chart_momentum,12/12/2025,18.1221,technical
 chart_momentum,12/19/2025,15.7679,technical
 chart_momentum,12/26/2025,18.2195,technical
@@ -890,7 +892,7 @@ chart_momentum,11/13/2026,4.8363,technical
 chart_momentum,11/20/2026,-6.3223,technical
 chart_momentum,11/27/2026,-1.2219,technical
 chart_momentum,12/4/2026,-4.2513,technical
-chart_volatility,12/5/2025,19.27,technical
+chart_momentum,12/11/2026,-4.1568,technical
 chart_volatility,12/12/2025,19.25,technical
 chart_volatility,12/19/2025,18.25,technical
 chart_volatility,12/26/2025,17.77,technical
@@ -943,35 +945,36 @@ chart_volatility,11/13/2026,20.62,technical
 chart_volatility,11/20/2026,30.94,technical
 chart_volatility,11/27/2026,23.82,technical
 chart_volatility,12/4/2026,22.54,technical
-info_breadth,AsOfDate,12/4/2026,technical
-info_breadth,ChartDateRange,2025-12-05 to 2026-12-04,technical
+chart_volatility,12/11/2026,24.22,technical
+info_breadth,AsOfDate,12/11/2026,technical
+info_breadth,ChartDateRange,2025-12-12 to 2026-12-11,technical
 info_breadth,ChartDescription,The Breadth chart displays the percentage of S&P 1500 constituent stocks trading above their 200-day moving average. The metric is updated weekly.,technical
 info_breadth,ChartInterpretation,"A high Breadth reading means that a large proportion of stocks in the broad market are participating in the current trend, reflecting a healthy, broad-based advance. A low Breadth reading means that fewer stocks are trading above their long-term trend line, which can signal a narrow, less durable market rally even if the headline index is rising.",technical
 info_breadth,ChartLabel,Breadth,technical
 info_breadth,ChartMetric,S&P 1500 % of Stocks Above 200-Day MA,technical
 info_breadth,ChartSource,S&P Global (https://www.spglobal.com/spdji/en/indices/equity/sp-composite-1500/#overview),technical
-info_breadth,CurrentScore,31,technical
-info_breadth,CurrentValue,50.33,technical
+info_breadth,CurrentScore,20,technical
+info_breadth,CurrentValue,41.68,technical
 info_breadth,OneYearTrend,Weakening,technical
-info_momentum,AsOfDate,12/4/2026,technical
-info_momentum,ChartDateRange,2025-12-05 to 2026-12-04,technical
+info_momentum,AsOfDate,12/11/2026,technical
+info_momentum,ChartDateRange,2025-12-12 to 2026-12-11,technical
 info_momentum,ChartDescription,"The Momentum chart displays Quartz's proprietary Momentum Score, which is calculated using 1-month, 3-month, 6-month, and 12-month trailing returns on the S&P 500 Price Index. The Score is updated and displayed on a weekly basis.",technical
 info_momentum,ChartInterpretation,A high positive Momentum Score means that the equity market is in a favorable upward trend while a negative Score means that the market is in a downward trend. Scores further away from zero indicate stronger trends while scores close to zero indicate that the Momentum factor is not currently driving the market in either direction.,technical
 info_momentum,ChartLabel,Momentum,technical
 info_momentum,ChartMetric,Quartz S&P 500 Trend Score,technical
 info_momentum,ChartSource,Quartz Partners and S&P Global (https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview),technical
-info_momentum,CurrentScore,25,technical
-info_momentum,CurrentValue,-4.2513,technical
+info_momentum,CurrentScore,26,technical
+info_momentum,CurrentValue,-4.1568,technical
 info_momentum,OneYearTrend,Weakening,technical
-info_volatility,AsOfDate,12/4/2026,technical
-info_volatility,ChartDateRange,2025-12-05 to 2026-12-04,technical
+info_volatility,AsOfDate,12/11/2026,technical
+info_volatility,ChartDateRange,2025-12-12 to 2026-12-11,technical
 info_volatility,ChartDescription,"The Volatility chart displays the Cboe 3-Month Volatility Index (VXV), which measures the market's expectation of S&P 500 volatility over the next three months.",technical
 info_volatility,ChartInterpretation,"A low Volatility reading corresponds to low expected/implied volatility, reflecting calm market conditions that are typically favorable for equities. A high Volatility reading corresponds to elevated expected volatility, reflecting investor uncertainty or stress, which has historically coincided with market drawdowns.",technical
 info_volatility,ChartLabel,Volatility,technical
 info_volatility,ChartMetric,CBOE 3-Month Volatility Index,technical
 info_volatility,ChartSource,Cboe Global Markets (https://www.cboe.com/us/indices/dashboard/vxv/),technical
-info_volatility,CurrentScore,30,technical
-info_volatility,CurrentValue,22.54,technical
+info_volatility,CurrentScore,24,technical
+info_volatility,CurrentValue,24.22,technical
 info_volatility,OneYearTrend,Weakening,technical
 chart_ev,12/31/2021,23.6,valuation
 chart_ev,1/31/2022,22,valuation
@@ -1170,7 +1173,7 @@ info_pe,ChartInterpretation,"A low reading indicates equities are cheap on a for
 info_pe,ChartLabel,Earnings Valuation,valuation
 info_pe,ChartMetric,S&P 500 Forward P/E Ratio,valuation
 info_pe,ChartSource,S&P Global (https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview),valuation
-info_pe,CurrentScore,29,valuation
+info_pe,CurrentScore,27,valuation
 info_pe,CurrentValue,18.2,valuation
 info_pe,OneYearTrend,Improving,valuation
 info_ps,AsOfDate,11/30/2026,valuation
